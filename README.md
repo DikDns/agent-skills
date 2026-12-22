@@ -18,5 +18,5 @@ Personal skills for Codex, Claude Code, Gemini CLI, and Antigravity.
 Install or resync locally after editing:
 
 ```bash
-npx skills add ~/Codes/agent-skills -g -a codex -a claude-code -a gemini-cli -a antigravity -y
+npx skills add ~/Codes/agent-skills -g -a codex -a claude-code -a gemini-cli -y
 ```
