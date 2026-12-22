@@ -1,15 +1,15 @@
 ---
 name: clickup
-description: 'Use when reading or changing anything in ClickUp via the `cup` CLI - tasks, sprints, comments, Docs, Chat, views, webhooks, or workspace structure. Triggers: task queries, status updates, sprint tracking, creating subtasks, posting comments, threaded replies, standup summaries, searching tasks, checking overdue items, assigning tasks, ClickUp Docs and doc pages (read, create, edit), ClickUp Chat channels and messages, views and view tasks, webhooks, exporting or archiving ClickUp data (knowledge transfer, off-boarding), creating or renaming spaces, folders, and lists, list templates, opening tasks in browser, checking auth or config, setting custom fields, deleting tasks, managing tags, managing checklists, editing comments, task links, time tracking, attachments, file uploads, listing members, listing fields, duplicating tasks, bulk operations, goals, key results, saved filters, favorites.'
+description: 'Use when reading or changing anything in ClickUp via the `cup` CLI: tasks, sprints, comments, Docs, Chat, views, webhooks, or workspace structure. Triggers: task queries, status updates, sprint tracking, creating subtasks, posting comments, threaded replies, standup summaries, searching tasks, checking overdue items, assigning tasks, ClickUp Docs and doc pages (read, create, edit), ClickUp Chat channels and messages, views and view tasks, webhooks, exporting or archiving ClickUp data (knowledge transfer, off-boarding), creating or renaming spaces, folders, and lists, list templates, opening tasks in browser, checking auth or config, setting custom fields, deleting tasks, managing tags, managing checklists, editing comments, task links, time tracking, attachments, file uploads, listing members, listing fields, duplicating tasks, bulk operations, goals, key results, saved filters, favorites.'
 ---
 
-# ClickUp CLI (`cup`) - skill version 1.46.2
+# ClickUp CLI (`cup`)
 
-Reference for AI agents using the `cup` CLI tool. Covers task management, sprint tracking, comments, time tracking, custom fields, goals, Docs, Chat, views, webhooks, workspace structure, export, and project workflows.
+Skill version 1.46.2. Reference for AI agents using the `cup` CLI tool. Covers task management, sprint tracking, comments, time tracking, custom fields, goals, Docs, Chat, views, webhooks, workspace structure, export, and project workflows.
 
-> **Version check:** Run `cup --version`. If your installed version is older than 1.46.2, update with `npm install -g @krodak/clickup-cli` and refresh this skill with `cup skill` (`cup skill --path <file>` installs to a custom location, `cup skill --print` writes it to stdout).
+> **Version check.** Run `cup --version`. If your installed version is older than 1.46.2, update with `npm install -g @krodak/clickup-cli` and refresh this skill with `cup skill` (`cup skill --path <file>` installs to a custom location, `cup skill --print` writes it to stdout).
 
-## Install & Configure
+## Install and configure
 
 ### Prerequisites
 
@@ -37,7 +37,7 @@ The user needs a personal API token from ClickUp:
 
 ### Configure
 
-**Non-interactive (recommended for agents):**
+Non-interactive (recommended for agents):
 
 ```bash
 cup init --token pk_USER_TOKEN --team TEAM_ID
@@ -45,13 +45,13 @@ cup init --token pk_USER_TOKEN --team TEAM_ID
 
 To find the team/workspace ID, the user can check their ClickUp URL: `https://app.clickup.com/TEAM_ID/...`
 
-**Interactive (for humans in a terminal):**
+Interactive (for humans in a terminal):
 
 ```bash
 cup init
 ```
 
-**Environment variables (no config file needed):**
+Environment variables (no config file needed):
 
 ```bash
 export CU_API_TOKEN="pk_..."
@@ -70,11 +70,11 @@ This prints the authenticated username and workspace. If it fails, the token or 
 
 Config stored at `~/.config/cup/config.json` with named profiles. Each profile has `apiToken` and `teamId`. Optional: `sprintFolderId` to pin sprint detection to a specific folder.
 
-Multiple profiles supported - use `cup profile add <name>` to create, `cup profile use <name>` to switch, or `-p <name>` flag for one-off overrides.
+Multiple profiles are supported. Use `cup profile add <name>` to create, `cup profile use <name>` to switch, or `-p <name>` flag for one-off overrides.
 
 `CU_PROFILE` environment variable selects a profile (overridden by `-p` flag).
 
-## Saved Filters (Quick Shortcuts)
+## Saved filters
 
 At the start of each session, run `cup filter list` to discover saved shortcuts for this workspace.
 
@@ -89,14 +89,14 @@ At the start of each session, run `cup filter list` to discover saved shortcuts 
 Example: `cup filter save sprint-tasks tasks --status "in progress" --list l1 -d "Current sprint tasks"`
 Then: `cup filter run sprint-tasks` is equivalent to `cup tasks --status "in progress" --list l1`
 
-## Output Modes
+## Output modes
 
 | Context | Default output | Override |
 | --- | --- | --- |
 | Terminal (TTY) | Interactive picker UI | `--json` for JSON |
 | Piped / non-TTY | Markdown tables | `--json` for JSON |
 
-- Default piped output is **Markdown** - optimized for agent context windows
+- Default piped output is Markdown to keep responses compact in agent context windows.
 - `cup task <id>` outputs a Markdown summary when piped; use `--json` for the full raw API object
 - Set `CU_OUTPUT=json` to always get JSON when piped
 - Agents typically don't need `--json` unless parsing structured data with `jq`
@@ -175,7 +175,7 @@ All commands support `--help` for full flag details. All commands support `--jso
 | `cup depend <id> [--on taskId] [--blocks taskId] [--remove]` | Add/remove dependencies |
 | `cup move <id> [--to listId\|sprint:current] [--remove listId]` | Add/remove task from lists. **`--to` + `--remove` together changes the task's _home_ list** (uses v3 `home_list` endpoint with auto status mapping). `--to` alone adds multi-list membership. `--to` accepts `sprint:current`. |
 | `cup field <id> [--set "Name" value\|--set "Name" --value-file path] [--remove "Name"]` | Set/remove custom field values (`--value-file` reads the value from a file or `-` for stdin; use for long/free-text values) |
-| `cup field-create <name> -t <type> [-d desc] [--options "a,b,c"] [--required] [--list id] [--lists id1,id2]` | Create a custom field — workspace-wide (default), on one list (`--list`), or bulk across lists (`--lists`, parallel, per-list reporting) |
+| `cup field-create <name> -t <type> [-d desc] [--options "a,b,c"] [--required] [--list id] [--lists id1,id2]` | Create a custom field workspace-wide (default), on one list (`--list`), or in bulk across lists (`--lists`, parallel, per-list reporting) |
 | `cup tag <id> [--add tags] [--remove tags]` | Add/remove tags on a task |
 | `cup link <taskId> <linksTo> [--remove]` | Link/unlink tasks |
 | `cup attach <taskId> <filePath>` | Upload file attachment |
@@ -213,7 +213,7 @@ All commands support `--help` for full flag details. All commands support `--jso
 | `cup doc-create <title> [-c content]` | Create a doc (root page is named after the title; `-c` writes its markdown content) |
 | `cup doc-page-create <docId> <name> [-c content\|--content-file path] [--parent-page pageId]` | Create doc page (`--content-file` reads markdown from a file or `-` for stdin) |
 | `cup doc-page-edit <docId> <pageId> [--name text] [-c content\|--content-file path]` | Edit doc page (`--content-file` reads markdown from a file or `-` for stdin) |
-| `cup doc-delete <docId>` | **Not supported** — ClickUp has no delete-Doc API (HTTP 405). Fails fast; delete Docs in the UI. Use `cup doc-page-delete` for a single page |
+| `cup doc-delete <docId>` | Not supported. ClickUp has no delete-Doc API (HTTP 405). Fails fast; delete Docs in the UI. Use `cup doc-page-delete` for a single page |
 | `cup doc-page-delete <docId> <pageId>` | Delete doc page |
 | `cup space-create <name>` | Create a space |
 | `cup list-create <spaceId> <name> [--folder folderId] [--copy-statuses-from id]` | Create a list in a space or folder |
@@ -255,7 +255,7 @@ All commands support `--help` for full flag details. All commands support `--jso
 | `cup config get <key>` / `set <key> <value>` / `path` | Manage config |
 | `cup completion <shell>` | Shell completions (bash/zsh/fish) |
 
-## Global Flags
+## Global flags
 
 | Flag | Description |
 | --- | --- |
@@ -266,7 +266,7 @@ All commands support `--help` for full flag details. All commands support `--jso
 > ones, so `cup create -p <taskId>` fails with `Profile "<taskId>" not found`. Use
 > `cup create --parent <taskId>`.
 
-## Flags & Conventions
+## Flags and conventions
 
 | Topic | Detail |
 | --- | --- |
@@ -297,13 +297,13 @@ All commands support `--help` for full flag details. All commands support `--jso
 | `cup delete` | DESTRUCTIVE. Requires `--confirm` in non-interactive mode. Cannot be undone |
 | Errors | Exit code 1 on errors. `cup auth --json` (also `CU_OUTPUT=json`) keeps authentication failures as JSON on stdout; other errors go to stderr. Strict parsing rejects excess/unknown arguments |
 | Rate limiting | The client retries HTTP 429 with `Retry-After`-aware backoff (up to 3 retries). Transient 502/503/504 retries are limited to GET/HEAD reads. Mutations are not replayed after gateway errors or transport failures: check remote state before retrying. Warnings go to stderr |
-| Multiline markdown (`-d` / `-m` / field values) | **Best for agents:** use `--description-file <path>` / `--message-file <path>` / `--value-file <path>` (or `-` for stdin) to bypass shell quoting entirely — see the multiline example below. For inline multiline, use a **quoted heredoc** `"$(cat <<'EOF' … EOF)"` — it preserves backticks, newlines, and apostrophes. **Footgun:** never split a `$'...'` string with `'\''` for an apostrophe — the tail drops back to normal single quotes and `\n` becomes literal text (e.g. `$'…team'\''s…\n## Goals'` breaks). Plain double quotes execute backticks as commands. |
+| Multiline markdown (`-d` / `-m` / field values) | **Best for agents.** Use `--description-file <path>`, `--message-file <path>`, or `--value-file <path>` (or `-` for stdin) to bypass shell quoting entirely. See the multiline example below. For inline multiline, use a quoted heredoc `"$(cat <<'EOF' ... EOF)"` to preserve backticks, newlines, and apostrophes. **Footgun.** Never split a `$'...'` string with `'\''` for an apostrophe, because the tail drops back to normal single quotes and `\n` becomes literal text (for example `$'...team'\''s...\n## Goals'` breaks). Plain double quotes execute backticks as commands. |
 | `--mention <user>` | Real ClickUp @mention (notifies the user). Accepts ID, email, username, or `me`. Repeatable. Also: `<@userId>` inline token in `-m` for mid-sentence mentions. Bare `@Name` is NOT parsed (ambiguous). On `comment`, `reply`, `comment-edit`, `list-comment`, `view-comment` |
 | Comment links | In comment messages, bare URLs (`https://...`) and markdown links (`[text](url)`) both render as clickable links. Unfurled preview cards are not supported (web-UI only) |
 
-> **Note:** `cup search`, `cup tasks`, `cup overdue`, and `cup assigned` default to tasks assigned to the current user. Use `--all` to include tasks assigned to others. This matters when searching for parent initiatives or team-wide items.
+> **Note.** `cup search`, `cup tasks`, `cup overdue`, and `cup assigned` default to tasks assigned to the current user. Use `--all` to include tasks assigned to others. This matters when searching for parent initiatives or team-wide items.
 
-## Interactive Mode (TTY)
+## Interactive mode (TTY)
 
 When running in a terminal (not piped), task-listing commands (`cup tasks`, `cup search`, `cup sprint`, `cup overdue`, `cup assigned`, `cup inbox`, `cup summary`) present an interactive task picker:
 
@@ -316,7 +316,7 @@ Other interactive prompts: sprint selection (when multiple match), workspace sel
 
 When piped or called with `--json`, all commands output non-interactive markdown or JSON. Agents should always use `--json` for structured data or pipe for markdown.
 
-## Agent Workflow Examples
+## Agent workflow examples
 
 ### Investigate a task
 
@@ -342,7 +342,7 @@ cup tasks --assignee me --created-after 2026-03-01  # my tasks created recently
 cup search "payment flow"            # multi-word search
 cup search auth --status "prog"      # fuzzy status match
 cup search "auth" --list 123 --space 456  # search within list and space
-cup search --assignee me             # no query — all my tasks
+cup search --assignee me             # no query, all my tasks
 cup search --assignee me --status "in progress"  # filter without query
 cup sprint                           # current sprint
 cup assigned                         # all my tasks by status
@@ -416,7 +416,7 @@ EOF
 )"
 ```
 
-Do **not** use `$'…team'\''s…\n\n## Goals'` — after the `'\''` apostrophe break the string is in normal single quotes, so `\n` is passed literally and headings/bullets render as `\n\n` text in ClickUp.
+Do not use `$'...team'\''s...\n\n## Goals'`. After the `'\''` apostrophe break the string is in normal single quotes, so `\n` is passed literally and headings and bullets render as `\n\n` text in ClickUp.
 
 ### Docs
 
@@ -502,6 +502,7 @@ cup summary                          # completed / in progress / overdue
 cup summary --hours 48               # wider window
 ```
 
-## DELETE SAFETY
+## Delete safety
 
-IMPORTANT: Always confirm with the user before running `cup delete`, `cup list-delete`, `cup folder-delete`, `cup space-delete`, `cup merge`, or `cup webhook delete`. These are destructive, irreversible operations. Even when using `--confirm` flag, verify the ID is correct with the user first.
+Always confirm with the user before running `cup delete`, `cup list-delete`, `cup folder-delete`, `cup space-delete`, `cup merge`, or `cup webhook delete`. These operations are destructive and irreversible. Even when passing `--confirm`, verify the ID with the user first.
+

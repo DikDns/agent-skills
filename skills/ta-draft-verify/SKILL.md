@@ -5,7 +5,7 @@ description: Use when drafting, revising, or checking a paragraph, section, or c
 
 # TA draft and verify pipeline
 
-Run the full Indonesian academic drafting pipeline in strict order so structure, citation accuracy, personal thesis voice, and formal EYD rules all hold before presenting final prose.
+Run these four steps in order so paragraph structure, citations, thesis voice, and formal EYD rules hold before delivering final prose.
 
 ## Pipeline
 
@@ -19,14 +19,14 @@ Run the full Indonesian academic drafting pipeline in strict order so structure,
 
 3. **Draft and calibrate voice (`ta-gaya-akademik`).**
    - Match the user's established thesis rhythm and transitions.
-   - Keep each paragraph tight: 3 to 4 sentences (5 is a hard cap). Move overflow detail to another paragraph or section.
+   - Keep each paragraph to 3 or 4 sentences, with 5 as a hard cap. Move overflow detail to another paragraph or section.
    - Explain every technical term, method name, or statistical metric in plain Indonesian on first mention, or cut the term.
 
-4. **Final lint and unslop (`ta-kaidah-kebahasaan-ilmiah` + `unslop`).**
-   - Run the complete formal Indonesian self-check: objective tone (no first-person pronouns), zero `di mana` / `yang mana` calques, proper `di-` vs `di` and `pun`, valid `dkk.` (3+ authors only) and citation punctuation, and consistent italics for foreign terms.
-   - Strip jargon, buzzwords, filler, and stiff AI phrasing.
+4. **Run final lint and unslop (`ta-kaidah-kebahasaan-ilmiah` + `unslop`).**
+   - Run the complete formal Indonesian self-check: objective tone with no first-person pronouns, zero `di mana` or `yang mana` calques, proper `di-` vs `di` and `pun`, valid `dkk.` for 3 or more authors only, accurate citation punctuation, and consistent italics for foreign terms.
+   - Cut jargon, buzzwords, filler, and stiff AI phrasing.
    - If a habit in `ta-gaya-akademik` conflicts with `ta-kaidah-kebahasaan-ilmiah`, `ta-kaidah-kebahasaan-ilmiah` wins.
 
 ## Completion criterion
 
-Every drafted or revised paragraph passes all 4 gates, every citation is verified (or tagged `[perlu sumber]`), and no technical term appears without a plain explanation.
+Every drafted or revised paragraph passes all 4 gates, every citation is verified or tagged `[perlu sumber]`, and no technical term appears without a plain explanation.

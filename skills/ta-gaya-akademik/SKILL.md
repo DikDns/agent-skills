@@ -1,62 +1,64 @@
 ---
 name: ta-gaya-akademik
-description: Use when calibrating word choice, sentence rhythm, citation phrasing, transition words, or definition patterns to match the user's own established TA/skripsi writing voice — after ide pokok and paragraph type are already decided (ta-merumuskan-paragraf) and before/while finalizing prose, so new TA chapters read consistent with the user's prior finished thesis rather than generic AI academic voice.
+description: Use when calibrating word choice, sentence rhythm, citation phrasing, transition words, or definition patterns to match the user's established TA or skripsi writing voice, after ide pokok and paragraph type are decided (ta-merumuskan-paragraf) and before finalizing prose.
 ---
 
-# Gaya Akademik TA (kalibrasi suara penulisan)
+# Gaya akademik TA
 
 ## Overview
 
-Pola gaya diambil dari analisis skripsi user sendiri yang sudah lulus sidang (*Rancang Bangun Gim Eksploratif Mount Corvo...*, Bab I & II). **Acuan yang lebih baru dan lebih mengikat: paragraf yang sudah user setujui/revisi sendiri di proposal TTG SIHUMA (LB 5 paragraf × 3–4 kalimat, 75–115 kata; Bab III) — salinan teks di `~/Documents/TA/Skripsi/lb-draft-2026-10-13/ttg-proposal-2026-10-13.txt`.** Kalau Corvo dan TTG beda, ikuti TTG (user, 2026-10-13). Dipakai untuk kalibrasi TONE/RITME kalimat supaya TA baru berasa konsisten dengan suara penulisan user — BUKAN untuk menyalin isi/konten (topik beda total).
+Pola gaya diambil dari skripsi pengguna yang sudah lulus sidang (*Rancang Bangun Gim Eksploratif Mount Corvo...*, Bab I dan II). Acuan yang lebih baru dan lebih mengikat adalah paragraf yang sudah pengguna setujui dan revisi sendiri pada proposal TTG SIHUMA (Latar Belakang 5 paragraf, masing-masing 3 sampai 4 kalimat, 75 sampai 115 kata; serta Bab III). Salinan teksnya ada di `~/Documents/TA/Skripsi/lb-draft-2026-10-13/ttg-proposal-2026-10-13.txt`. Jika acuan Corvo dan TTG berbeda, ikuti TTG (konfirmasi pengguna, 2026-10-13). Gunakan skill ini untuk menyelaraskan nada dan ritme kalimat, bukan menyalin konten.
 
-Urutan pemakaian: `ta-merumuskan-paragraf` (ide pokok + jenis paragraf) → tulis draft → kalibrasi gaya pakai skill ini → `ta-kaidah-kebahasaan-ilmiah` (self-check EYD, final gate).
+Urutan pemakaian: `ta-merumuskan-paragraf` (ide pokok dan jenis paragraf), tulis draf, kalibrasi gaya dengan skill ini, lalu `ta-kaidah-kebahasaan-ilmiah` sebagai pemeriksaan akhir EYD.
 
-**Kalau gaya lama di sini bentrok dengan `ta-kaidah-kebahasaan-ilmiah`, kaidah-kebahasaan yang MENANG** — lihat catatan "di mana" di bawah.
+Jika kebiasaan gaya lama di sini bentrok dengan `ta-kaidah-kebahasaan-ilmiah`, aturan `ta-kaidah-kebahasaan-ilmiah` yang berlaku. Lihat bagian kebiasaan lama di bawah.
 
-## Pola alur Latar Belakang (funnel 5-paragraf)
+## Pola alur Latar Belakang (funnel 5 paragraf)
 
-| # | Fungsi | Pola pembuka/penutup |
+| Urutan | Fungsi | Pola pembuka dan penutup |
 |---|---|---|
-| 1 | Fenomena umum + data bersitasi | Buka kalimat fenomena luas, tutup dengan kalimat sintesis mini |
-| 2 | Tinjauan studi terkait | Satu kalimat = satu studi, urut studi-demi-studi (bukan sitasi ditumpuk di satu kalimat) |
-| 3 | Gap statement | Buka "Meskipun potensi/demikian...", tutup kalimat gap eksplisit ("Belum ada penelitian yang...") |
-| 4 | Solusi yang diajukan | Buka "Berdasarkan permasalahan tersebut, penelitian ini mengajukan/mengembangkan..." |
-| 5 | Penegasan fokus + metode evaluasi | Tutup dengan kalimat hipotesis/ekspektasi hasil |
+| 1 | Fenomena umum dan data bersitasi | Buka dengan fenomena luas, tutup dengan kalimat sintesis singkat |
+| 2 | Tinjauan studi terkait | Satu kalimat untuk satu studi, urut studi demi studi, bukan menumpuk banyak sitasi di satu kalimat |
+| 3 | Pernyataan *gap* | Buka dengan "Meskipun potensi..." atau "Meskipun demikian...", tutup dengan kalimat *gap* eksplisit ("Belum ada penelitian yang...") |
+| 4 | Solusi yang diajukan | Buka dengan "Berdasarkan permasalahan tersebut, penelitian ini mengajukan/mengembangkan..." |
+| 5 | Penegasan fokus dan metode evaluasi | Tutup dengan kalimat hipotesis atau ekspektasi hasil |
 
-Tiap paragraf secara individual **deduktif** (kalimat topik di awal), tapi lintas 5 paragraf alurnya funnel umum→khusus ("deduktif berantai") — beda level dari pemilihan deduktif/induktif per-paragraf di `ta-merumuskan-paragraf`.
+Tiap paragraf secara individual bersifat deduktif dengan kalimat topik di awal, sedangkan lintas lima paragraf alurnya mengerucut dari umum ke khusus (deduktif berantai). Ini berbeda level dari pilihan deduktif atau induktif per paragraf di `ta-merumuskan-paragraf`.
 
 ## Gaya kalimat
 
-- **Panjang paragraf: 3–4 kalimat (5 = batas keras), kalimat pendek, satu ide pokok, tanpa embel-embel.** Kalau isi tidak muat, pindahkan detail ke Bab II/III atau Ruang Lingkup, jangan panjangkan paragraf (teguran user 2026-10-13: paragraf 8 kalimat memenuhi satu halaman gdoc).
-- **Tiap istilah teknis, nama metode, dan angka statistik wajib dijelaskan polos satu klausa saat pertama muncul ("..., yaitu ..." / "*istilah* (penjelasan)"), atau dibuang.** Jangan sekadar menyebut nama (teguran user 2026-10-16: "sok pinter nyebutin istilah tanpa menjelaskan artinya").
-- Subjek kalimat = hal yang dibahas (atau pasif), sitasi menempel di akhir kalimat. Pola "Nama dkk. (Tahun) melakukan ..." dipakai sesekali saja, BUKAN pola bawaan untuk deretan studi (teguran user 2026-10-13).
-- Aktif dominan di bagian argumentasi/tinjauan pustaka; pasif lebih sering di bagian metode/batasan ("dibatasi pada...", "diukur menggunakan...").
-- Kalimat sedang–panjang, klausa majemuk, sitasi menempel di akhir klausa (bukan sebagai kalimat sisipan terpisah).
-- Konsisten TANPA kata ganti orang pertama — selaras dengan poin 1 `ta-kaidah-kebahasaan-ilmiah`.
+- **Panjang paragraf.** Jaga di 3 sampai 4 kalimat, dengan 5 kalimat sebagai batas keras. Gunakan kalimat pendek, satu ide pokok, tanpa embel-embel. Jika isi tidak muat, pindahkan detail ke Bab II, Bab III, atau Ruang Lingkup (catatan pengguna 2026-10-13: paragraf 8 kalimat memenuhi satu halaman Google Docs).
+- **Penjelasan istilah.** Jelaskan setiap istilah teknis, nama metode, dan angka statistik dalam satu klausa polos saat pertama muncul, misalnya memakai pola "..., yaitu ..." atau "*istilah* (penjelasan)". Jika tidak perlu, buang istilahnya (catatan pengguna 2026-10-16: jangan menyebut istilah tanpa menjelaskan artinya).
+- **Subjek kalimat.** Jadikan hal yang dibahas sebagai subjek, atau gunakan bentuk pasif, dengan sitasi menempel di akhir kalimat. Pola "Nama dkk. (Tahun) melakukan ..." dipakai sesekali saja, bukan pola bawaan untuk deretan studi (catatan pengguna 2026-10-13).
+- **Aktif dan pasif.** Kalimat aktif dominan di argumentasi dan tinjauan pustaka. Kalimat pasif lebih sering dipakai di metode dan batasan ("dibatasi pada...", "diukur menggunakan...").
+- **Struktur klausa.** Gunakan kalimat sedang hingga panjang berklausa majemuk, dengan sitasi menempel di akhir klausa, bukan sebagai kalimat sisipan terpisah.
+- **Tanpa orang pertama.** Hindari kata ganti orang pertama secara konsisten, selaras dengan poin 1 `ta-kaidah-kebahasaan-ilmiah`.
 
-## Gaya sitasi (dua pola, keduanya sah)
+## Gaya sitasi
 
-1. **Sitasi menempel akhir kalimat**: `...parafrasa... (Nama dkk., Tahun).` — pola paling sering dipakai.
-2. **Nama jadi subjek kalimat**: `Nama dkk. (Tahun) menemukan/membuktikan/menggunakan bahwa ...` — dipakai saat merangkum kontribusi SATU studi secara spesifik (biasanya di paragraf tinjauan studi-demi-studi).
+Dua pola parafrasa berikut sama-sama sah:
 
-Catatan: pakai `dkk.` (bukan `et al.`) walau sumbernya berbahasa Inggris — HANYA untuk 3+ penulis. Untuk tepat 2 penulis, tulis `Nama1 dan Nama2 (Tahun)`, bukan "dkk." (mis. "Pratama dan Santoso (2022)"). Dua pola ini untuk **parafrasa**, beda dari format kutipan langsung ber-halaman di poin 15 `ta-kaidah-kebahasaan-ilmiah` (yang dipakai kalau memang mengutip verbatim).
+1. **Sitasi di akhir kalimat.** `...parafrasa... (Nama dkk., Tahun).` Ini pola yang paling sering dipakai.
+2. **Nama penulis sebagai subjek.** `Nama dkk. (Tahun) menemukan/membuktikan/menggunakan bahwa ...` Pakai saat merangkum kontribusi satu studi secara spesifik, biasanya di paragraf tinjauan studi demi studi.
 
-## Kata transisi yang konsisten dipakai
+Gunakan `dkk.` alih-alih `et al.` meskipun sumbernya berbahasa Inggris, khusus untuk tiga penulis atau lebih. Untuk tepat dua penulis, tulis `Nama1 dan Nama2 (Tahun)`, misalnya "Pratama dan Santoso (2022)". Kedua pola ini khusus untuk parafrasa, berbeda dari format kutipan langsung berhalaman pada poin 15 `ta-kaidah-kebahasaan-ilmiah`.
 
-`Namun,` `Meskipun demikian,` `Meskipun potensi ..., ` `Hal ini mengindikasikan/menciptakan ...` `Di sisi lain,` `Sebaliknya,` `Sebagai alternatif solusi terhadap permasalahan tersebut,` `Berdasarkan permasalahan/tinjauan/latar belakang tersebut,` `Sejalan dengan ...,` `Secara spesifik,` `Tidak hanya itu,` `Oleh karena itu,`
+## Kata transisi
 
-Pakai variasi dari daftar ini, jangan cuma "Oleh karena itu"/"Selain itu" berulang di satu bab.
+Variasikan transisi dari daftar berikut agar tidak mengulang "Oleh karena itu" atau "Selain itu" terus-menerus dalam satu bab:
+
+`Namun,` `Meskipun demikian,` `Meskipun potensi ...,` `Hal ini mengindikasikan/menciptakan ...` `Di sisi lain,` `Sebaliknya,` `Sebagai alternatif solusi terhadap permasalahan tersebut,` `Berdasarkan permasalahan/tinjauan/latar belakang tersebut,` `Sejalan dengan ...,` `Secara spesifik,` `Tidak hanya itu,` `Oleh karena itu,`
 
 ## Pola definisi istilah
 
-Format: `[istilah asing, italic] (definisi/padanan singkat Indonesia)` — contoh: "ketegangan (*arousal*) tinggi", "pengalaman *Eudaimonic* (bermakna dan reflektif)". Untuk definisi berdimensi/beristilah banyak, satu istilah satu kalimat pendek: `*Mastery* (perasaan kompeten mempelajari hal baru)`.
+Gunakan format `*istilah asing* (definisi atau padanan singkat Indonesia)`, misalnya "ketegangan (*arousal*) tinggi" atau "pengalaman *Eudaimonic* (bermakna dan reflektif)". Untuk definisi berdimensi banyak, tulis satu istilah dalam satu kalimat pendek, misalnya `*Mastery* (perasaan kompeten mempelajari hal baru)`.
 
-Akronim panjang didefinisikan LENGKAP sekali di kemunculan pertama, kepanjangannya + akronim dalam kurung, sesudahnya pakai akronim saja — selaras poin 11 `ta-kaidah-kebahasaan-ilmiah`.
+Definisikan akronim panjang secara lengkap sekali pada kemunculan pertama: tulis kepanjangannya diikuti akronim dalam tanda kurung. Setelah itu gunakan akronimnya saja, selaras dengan poin 11 `ta-kaidah-kebahasaan-ilmiah`.
 
-## Ciri lain
+## Cetak miring dan akronim teknis
 
-- Istilah asing/teknis dicetak *miring* KONSISTEN di setiap kemunculan sepanjang naskah, bukan cuma sekali di awal — KECUALI akronim teknis baku (`WebGIS`, `GIS`, `SIG`, `GPS`, `API`, `SAW`), yang tetap tegak walau berasal dari singkatan istilah asing. Lihat poin 10 `ta-kaidah-kebahasaan-ilmiah` — jangan generalisasi "istilah asing = miring" ke akronim ini walau skill ini dipanggil sendirian tanpa `ta-kaidah-kebahasaan-ilmiah`.
+Cetak miring istilah asing dan teknis secara konsisten pada setiap kemunculan di sepanjang naskah, bukan sekali di awal saja. Pengecualian berlaku untuk akronim teknis baku (`WebGIS`, `GIS`, `SIG`, `GPS`, `API`, `SAW`) yang tetap ditulis tegak meski berasal dari singkatan istilah asing. Rujuk poin 10 `ta-kaidah-kebahasaan-ilmiah` agar akronim ini tidak ikut dimiringkan saat skill ini dipanggil sendiri.
 
-## Caveat — kebiasaan lama yang JANGAN ditiru
+## Kebiasaan lama yang tidak ditiru
 
-TA lama user cukup sering pakai **"di mana" sebagai anak kalimat** (mis. "... isu krusial, di mana tingkat stres ... meningkat ..."). Ini kebiasaan gaya lama yang melanggar poin 3 `ta-kaidah-kebahasaan-ilmiah` (calque "where", dilarang di kalimat informatif). Untuk TA baru: JANGAN direplikasi — restrukturisasi kalimatnya walau di TA lama polanya begitu. Skill kebahasaan menang di titik bentrok ini.
+TA lama pengguna cukup sering memakai "di mana" sebagai penghubung anak kalimat, misalnya "... isu krusial, di mana tingkat stres ... meningkat ...". Pola ini melanggar poin 3 `ta-kaidah-kebahasaan-ilmiah` karena merupakan terjemahan literal dari "where" dan dilarang pada kalimat informatif. Jangan replikasi pola ini pada TA baru; susun ulang kalimatnya. Aturan `ta-kaidah-kebahasaan-ilmiah` menang di titik bentrok ini.

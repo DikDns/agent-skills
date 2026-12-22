@@ -1,54 +1,56 @@
 ---
 name: ta-merumuskan-paragraf
-description: Use when about to draft a NEW paragraph or narrative subsection of a formal Indonesian academic document (skripsi, tesis, TA, proposal penelitian) — before writing the paragraph's actual sentences, not when only editing an existing sentence.
+description: Use when about to draft a new paragraph or narrative subsection of a formal Indonesian academic document (skripsi, tesis, TA, proposal penelitian), before writing the paragraph's actual sentences, not when only editing an existing sentence.
 ---
 
-# Merumuskan Paragraf TA
+# Merumuskan paragraf TA
 
 ## Overview
 
-Paragraf akademik formal dibangun dari **satu ide pokok** yang eksplisit, lalu ditata jadi deduktif atau induktif sesuai fungsinya. Rumuskan ide pokok dan pilih jenis paragraf SEBELUM menulis kalimat penuh — menulis dulu baru mikir struktur belakangan hampir selalu menghasilkan paragraf yang melebar ke >1 topik atau kalimat utamanya kabur.
+Bangun setiap paragraf akademik formal dari satu ide pokok yang eksplisit, lalu susun sebagai deduktif atau induktif sesuai fungsinya. Rumuskan ide pokok dan pilih jenis paragraf sebelum menulis kalimat penuh. Menulis dulu lalu memikirkan struktur belakangan sering membuat paragraf melebar ke lebih dari satu topik atau mengaburkan kalimat utamanya.
 
-**REQUIRED SUB-SKILL setelah draf paragraf jadi:** `ta-kaidah-kebahasaan-ilmiah` — dipakai sebagai self-check SESUDAH langkah 4 di bawah, bukan pengganti alur ini.
+Setelah draf paragraf selesai, jalankan `ta-kaidah-kebahasaan-ilmiah` sebagai pemeriksaan akhir sesudah langkah 4 di bawah.
 
-## Alur wajib (tiap paragraf baru)
+## Alur wajib untuk tiap paragraf baru
 
-1. **Ide pokok** — tulis 1 kalimat yang meringkas gagasan utama paragraf ini. Kalau tidak bisa diringkas jadi 1 kalimat, paragraf itu memuat lebih dari satu ide pokok → pecah jadi paragraf terpisah, jangan dipaksa satu paragraf.
-2. **Jenis paragraf** — pilih berdasarkan fungsi retorisnya (lihat tabel di bawah), bukan asal pilih.
-3. **Kalimat penjelas** — daftar 2–4 poin pendukung ide pokok (data, contoh, kutipan, akibat/konsekuensi). Klaim faktual/angka tanpa sumber ditandai `[perlu sumber]` — jangan dikarang supaya kalimatnya terdengar meyakinkan.
-4. **Tulis paragraf utuh** mengikuti outline di atas, urutan kalimat penjelas mengikuti urutan logika (umum→khusus untuk deduktif, khusus→umum untuk induktif).
+1. **Ide pokok.** Tulis satu kalimat yang meringkas gagasan utama paragraf. Jika tidak bisa diringkas jadi satu kalimat, paragraf itu memuat lebih dari satu ide pokok. Pecah menjadi paragraf terpisah.
+2. **Jenis paragraf.** Pilih berdasarkan fungsi retorisnya pada tabel di bawah.
+3. **Kalimat penjelas.** Daftar 2 sampai 4 poin pendukung ide pokok berupa data, contoh, kutipan, atau konsekuensi. Tandai klaim faktual atau angka tanpa sumber dengan `[perlu sumber]`. Jangan mengarang angka atau rujukan.
+4. **Tulis paragraf utuh.** Susun kalimat mengikuti kerangka di atas sesuai urutan logika: umum ke khusus untuk deduktif, khusus ke umum untuk induktif.
 
-Outline langkah 1–3 boleh singkat (bullet 3–5 baris) — tidak perlu ditunjukkan ke user kecuali diminta, tapi harus benar-benar dipikirkan dulu, bukan dilewati diam-diam.
+Kerangka langkah 1 sampai 3 cukup singkat (3 sampai 5 baris). Tidak perlu ditampilkan ke pengguna kecuali diminta, tetapi tetap wajib disusun sebelum menulis.
 
 ## Ide pokok vs kalimat penjelas
 
-- **Ide pokok (gagasan utama)**: inti yang dikembangkan seluruh kalimat lain dalam paragraf itu. Satu paragraf = satu ide pokok.
-- **Kalimat penjelas**: kalimat-kalimat yang menguraikan, membuktikan, atau memberi contoh untuk ide pokok — tidak boleh membawa topik baru yang tidak menopang ide pokok tsb.
+- **Ide pokok (gagasan utama).** Inti yang dikembangkan seluruh kalimat lain dalam paragraf. Satu paragraf hanya memuat satu ide pokok.
+- **Kalimat penjelas.** Kalimat yang menguraikan, membuktikan, atau memberi contoh bagi ide pokok. Kalimat penjelas tidak boleh membawa topik baru di luar ide pokok tersebut.
 
 ## Pilih jenis paragraf
 
 | Fungsi paragraf | Jenis | Pola | Contoh konteks TA |
 |---|---|---|---|
-| Definisi istilah, pembuka subbab, penjelasan konsep/metode | **Deduktif** | Kalimat utama di awal → kalimat penjelas merinci | "*Simple Additive Weighting* adalah metode ... Metode ini bekerja dengan ..." |
-| Membangun argumen dari fenomena/data/kutipan menuju simpulan atau *gap* masalah | **Induktif** | Fakta/data/kutipan → kalimat utama (simpulan) di akhir | Latar Belakang: kondisi permukiman → data RLH/RTLH → *gap* pendataan manual → kebutuhan sistem |
-| Menegaskan ulang poin penting di subbab panjang (jarang dipakai) | **Campuran** | Kalimat utama di awal, ditegaskan lagi di akhir | Simpulan subbab yang merangkum beberapa paragraf sebelumnya |
+| Definisi istilah, pembuka subbab, penjelasan konsep atau metode | Deduktif | Kalimat utama di awal, diikuti kalimat penjelas yang merinci | "*Simple Additive Weighting* adalah metode ... Metode ini bekerja dengan ..." |
+| Membangun argumen dari fenomena, data, atau kutipan menuju simpulan atau *gap* masalah | Induktif | Fakta, data, atau kutipan, ditutup kalimat utama berupa simpulan di akhir | Latar Belakang: kondisi permukiman, data RLH/RTLH, *gap* pendataan manual, lalu kebutuhan sistem |
+| Menegaskan ulang poin penting di subbab panjang (jarang dipakai) | Campuran | Kalimat utama di awal, ditegaskan lagi di akhir | Simpulan subbab yang merangkum beberapa paragraf sebelumnya |
 
-Latar Belakang TA hampir selalu **induktif** per paragraf-alinea besar (umum → spesifik → *gap* → arah solusi), tapi paragraf pendek di dalamnya (definisi istilah, penjelasan regulasi) tetap boleh deduktif.
+Latar Belakang TA umumnya induktif per alinea besar (umum, spesifik, *gap*, lalu arah solusi). Paragraf pendek di dalamnya, seperti definisi istilah atau penjelasan regulasi, tetap boleh deduktif.
 
-## Red flags — stop, rumuskan ulang sebelum lanjut menulis
+## Red flags
 
-- Langsung menulis kalimat mengalir tanpa ide pokok eksplisit dipikirkan lebih dulu.
-- Satu paragraf memuat lebih dari satu ide pokok / lompat topik di tengah paragraf.
-- Klaim angka atau fakta spesifik tanpa sumber dan tanpa tanda `[perlu sumber]`.
-- Paragraf Latar Belakang ditulis deduktif padahal fungsinya membangun argumen menuju *gap* masalah (harusnya induktif).
+Berhenti dan rumuskan ulang sebelum lanjut menulis jika menemukan salah satu kondisi berikut:
+
+- Langsung menulis kalimat mengalir tanpa menentukan ide pokok eksplisit terlebih dahulu.
+- Satu paragraf memuat lebih dari satu ide pokok atau melompat topik di tengah paragraf.
+- Klaim angka atau fakta spesifik ditulis tanpa sumber dan tanpa tanda `[perlu sumber]`.
+- Paragraf Latar Belakang ditulis deduktif padahal fungsinya membangun argumen menuju *gap* masalah.
 
 | Alasan melewati langkah ini | Kenyataan |
 |---|---|
-| "Ide pokoknya kan sudah jelas dari konteks sebelumnya" | Tetap wajib dirumuskan eksplisit — itu yang mencegah paragraf melebar ke topik lain saat ditulis. |
-| "Nanti juga kelihatan pas paragrafnya sudah jadi" | Menulis dulu baru mikir struktur sering menghasilkan paragraf deduktif/induktif tertukar atau bercampur. |
-| "User cuma minta draf cepat, jangan lama-lama" | Outline 3–5 baris tidak menambah waktu berarti dibanding merevisi ulang paragraf yang ambigu/melebar nanti. |
-| "Ini kan cuma satu kalimat pendek, gak perlu outline" | Kalau memang cuma 1 kalimat, ide pokoknya = kalimat itu sendiri — tetap identifikasi, cuma tidak butuh kalimat penjelas tambahan. |
+| "Ide pokoknya sudah jelas dari konteks sebelumnya" | Tetap rumuskan secara eksplisit agar paragraf tidak melebar ke topik lain saat ditulis. |
+| "Nanti kelihatan setelah paragrafnya jadi" | Menulis dulu lalu mengatur struktur belakangan sering menukar atau mencampur pola deduktif dan induktif. |
+| "Pengguna cuma minta draf cepat" | Kerangka 3 sampai 5 baris jauh lebih cepat daripada merevisi ulang paragraf yang melebar. |
+| "Ini cuma satu kalimat pendek, tidak perlu kerangka" | Jika hanya satu kalimat, ide pokoknya adalah kalimat itu sendiri. Tetap identifikasi meski tanpa kalimat penjelas tambahan. |
 
 ## Setelah paragraf ditulis
 
-Jalankan self-check `ta-kaidah-kebahasaan-ilmiah` (kaidah kebahasaan, EYD, format kutipan) sebelum menganggap paragraf selesai. Kalau gaya/nada perlu dikalibrasi supaya konsisten dengan tulisan pengguna sebelumnya, cek juga `ta-gaya-akademik`.
+Jalankan pemeriksaan akhir dengan `ta-kaidah-kebahasaan-ilmiah` untuk kaidah kebahasaan, EYD, dan format kutipan sebelum menganggap paragraf selesai. Jika gaya dan ritme perlu diselaraskan dengan tulisan pengguna sebelumnya, cek juga `ta-gaya-akademik`.

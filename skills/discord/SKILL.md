@@ -5,21 +5,21 @@ description: Use when reading, sending, replying, reacting, managing threads or 
 
 # Discord REST API
 
-Communicate on Discord using the REST v10 API (`https://discord.com/api/v10`) with `curl` or Python stdlib (`urllib.request` / `http.client`). No bundled scripts are required.
+Communicate on Discord using the REST v10 API (`https://discord.com/api/v10`) with `curl` or Python stdlib (`urllib.request` or `http.client`), without bundled scripts.
 
 ## Authentication and environment
 
 - Read the token from `DISCORD_TOKEN` in the environment. Never print, echo, log, or hardcode the token value.
-- User token (default): send header `Authorization: $DISCORD_TOKEN` with no prefix.
-- Bot token: send header `Authorization: Bot $DISCORD_TOKEN` only when the user specifies a bot token or `DISCORD_TOKEN_TYPE=bot` is set.
-- Optional defaults: `DISCORD_FORUM_CHANNEL_ID` and `DISCORD_FORUM_TAG_ID` for PR forum posts.
-- Strip `DISCORD_TOKEN` from child processes that do not call Discord (for example `gh`).
+- **User token (default).** Send header `Authorization: $DISCORD_TOKEN` with no prefix.
+- **Bot token.** Send header `Authorization: Bot $DISCORD_TOKEN` only when the user specifies a bot token or `DISCORD_TOKEN_TYPE=bot` is set.
+- **Optional defaults.** `DISCORD_FORUM_CHANNEL_ID` and `DISCORD_FORUM_TAG_ID` for PR forum posts.
+- Strip `DISCORD_TOKEN` from child processes that do not call Discord, such as `gh`.
 
 ## Safety rules
 
-1. **Confirm before writing.** Preview the target channel or user and exact message body before any `POST`, `PATCH`, or `DELETE` call. A user prompt that names both the target and message (or explicitly says to post/archive a specific PR or thread) counts as authorization.
-2. **Prevent accidental pings.** Include `"allowed_mentions": {"parse": []}` on every message payload unless the user explicitly asks to mention someone (then pass explicit `"allowed_mentions": {"users": ["<id>"]}`).
-3. **Never blindly retry writes.** After a timeout or 5xx error on `POST`, `PATCH`, or `DELETE`, read the channel or forum first to check whether the write already landed.
+1. **Confirm before writing.** Preview the target channel or user and exact message body before any `POST`, `PATCH`, or `DELETE` call. A user prompt naming both the target and message, or asking to post or archive a specific PR or thread, counts as authorization.
+2. **Prevent accidental pings.** Include `"allowed_mentions": {"parse": []}` on every message payload unless the user asks to mention someone. When mentioning someone, pass `"allowed_mentions": {"users": ["<id>"]}`.
+3. **Never blindly retry writes.** After a timeout or 5xx error on `POST`, `PATCH`, or `DELETE`, read the channel or forum first to check whether the write landed.
 4. **Respect rate limits.** On HTTP 429, read `retry_after` from the JSON response body and wait before retrying.
 
 ## Endpoint quick reference
@@ -45,7 +45,7 @@ Base URL: `https://discord.com/api/v10`
 
 ## Request pattern
 
-Use Python stdlib to build JSON cleanly without shell-quoting bugs:
+Use Python stdlib to build JSON without shell-quoting bugs:
 
 ```bash
 python3 - <<'EOF'
@@ -73,5 +73,5 @@ EOF
 
 When posting or archiving a GitHub PR in a configured Discord Forum (`DISCORD_FORUM_CHANNEL_ID`):
 
-1. **Post an open PR.** Run `gh pr view <number-or-url> --json state,title,url` (omit `<number-or-url>` for the current branch). Verify `state == "OPEN"`. Show the PR title and URL for preview, or post directly if authorized. Send `POST /channels/$DISCORD_FORUM_CHANNEL_ID/threads?use_nested_fields=true` with `name` truncated to 100 chars, `message.content` set to the PR URL (plus any requested note or mention), and `applied_tags: ["$DISCORD_FORUM_TAG_ID"]` when `DISCORD_FORUM_TAG_ID` is set. Print `https://discord.com/channels/{guild_id}/{id}`.
-2. **Archive a merged PR thread.** Fetch `GET /channels/{thread_id}` and verify `parent_id == $DISCORD_FORUM_CHANNEL_ID` and `type == 11`. Read the starter message via `GET /channels/{thread_id}/messages?around={thread_id}&limit=1`, extract the GitHub PR URL, check `gh pr view <url> --json state` (with `DISCORD_TOKEN` removed from env), and send `PATCH /channels/{thread_id}` with `{"archived": true}` only when state is `MERGED` and the user asked to archive.
+1. **Post an open PR.** Run `gh pr view <number-or-url> --json state,title,url`, omitting `<number-or-url>` for the current branch. Verify `state == "OPEN"`. Show the PR title and URL for preview, or post directly if authorized. Send `POST /channels/$DISCORD_FORUM_CHANNEL_ID/threads?use_nested_fields=true` with `name` truncated to 100 chars, `message.content` set to the PR URL plus any requested note or mention, and `applied_tags: ["$DISCORD_FORUM_TAG_ID"]` when `DISCORD_FORUM_TAG_ID` is set. Print `https://discord.com/channels/{guild_id}/{id}`.
+2. **Archive a merged PR thread.** Fetch `GET /channels/{thread_id}` and verify `parent_id == $DISCORD_FORUM_CHANNEL_ID` and `type == 11`. Read the starter message via `GET /channels/{thread_id}/messages?around={thread_id}&limit=1`, extract the GitHub PR URL, check `gh pr view <url> --json state` after unsetting `DISCORD_TOKEN`, and send `PATCH /channels/{thread_id}` with `{"archived": true}` only when state is `MERGED` and the user asked to archive.

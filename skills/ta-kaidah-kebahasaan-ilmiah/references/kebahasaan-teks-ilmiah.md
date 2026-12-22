@@ -1,141 +1,134 @@
 # Kebahasaan dalam Penulisan Teks Ilmiah
 
-## Kesalahan yang sering muncul
+Sumber: materi perkuliahan Bahasa Indonesia mengenai kesalahan kebahasaan yang sering muncul dalam penulisan teks ilmiah.
 
-Hindari kata peneliti/saya/penulis: kalimat perlu objektif.
-Ubah kalimat/ubah kalimat dalam pasif.
-Ganti subjek menjadi hal yg dibahas.
+## 1. Objektivitas kalimat
 
----
+- Hindari kata ganti atau sebutan penulis seperti `peneliti`, `saya`, dan `penulis` agar kalimat bersifat objektif.
+- Ubah kalimat aktif berpelaku penulis menjadi bentuk pasif, atau ganti subjek kalimat menjadi objek/hal yang dibahas.
 
-**Semua susunan ini merupakan pemborosan**
+## 2. Pemborosan penanda definisi dan perincian
 
-… adalah ialah yakni yaitu sebagai berikut … (ini penggunaan yang salah, pakai salah satu saja)
+Penanda `adalah`, `ialah`, `yakni`, `yaitu`, dan `sebagai berikut` tidak boleh ditumpuk dalam satu kalimat; gunakan salah satu saja.
 
-(**adalah** baiknya digunakan untuk definisi)
+- Gunakan `adalah` terutama untuk kalimat definisi.
+- Frasa `di antaranya` digunakan dalam kalimat prosa lanjutan, bukan pengantar perincian berpoin, dan tidak diikuti tanda titik dua (`:`).
+- Jika sudah menggunakan tanda titik dua (`:`), jangan tambahkan `yaitu` atau `di antaranya`.
 
-- … adalah sebagai berikut … (salah)
-- …. yakni sebagai berikut …. (salah)
-- … yakni di antaranya … (salah)
-- … yaitu: (salah, pakai salah satu yaitu/:)
+| Status | Contoh | Catatan |
+|---|---|---|
+| Salah | `... adalah ialah yakni yaitu sebagai berikut ...` | Menumpuk penanda |
+| Salah | `... adalah sebagai berikut ...` | Dua penanda sekaligus |
+| Salah | `... yakni sebagai berikut ...` | Dua penanda sekaligus |
+| Salah | `... yakni di antaranya ...` | Dua penanda sekaligus |
+| Salah | `... yaitu:` | `yaitu` dan `:` redundan; pilih salah satu |
+| Benar | `... sebagai berikut.` | Pengantar rincian |
+| Benar | `Membaca yaitu kegiatan mengidentifikasi bentuk tertulis menjadi bentuk verbal.` | Definisi dalam kalimat |
+| Benar | `Jenis membaca ada tiga, yaitu membaca permulaan, membaca pemahaman, dan membaca kritis.` | Rincian memakai `yaitu` tanpa `:` |
+| Benar | `Jenis membaca ada tiga: membaca permulaan, membaca pemahaman, dan membaca kritis.` | Rincian memakai `:` tanpa `yaitu` |
 
-- … sebagai berikut. (benar)
-- Membaca yaitu kegiatan mengidentifikasi bentuk tertulis menjadi bentuk verbal. (benar)
-- Jenis membaca ada tiga, yaitu membaca permulaan, membaca pemahaman, dan membaca kritis. (benar)
-- Jenis membaca ada tiga: membaca permulaan, membaca pemahaman, dan membaca kritis. (benar)
+## 3. Larangan "di mana" dan "yang mana"
 
----
+Hapus kata `di mana` dan `yang mana` sebagai penghubung anak kalimat. Keduanya tidak boleh digunakan dalam kalimat informatif (bukan kalimat tanya).
 
-**Hapus kata** "di mana", "yang mana".
-Ini tidak boleh digunakan di kalimat informatif.
+## 4. Penulisan partikel "pun"
 
----
+Partikel `pun` yang bermakna `'juga'` ditulis terpisah (diberi spasi) dari kata yang mendahuluinya.
 
-**pun** bermakna "juga": diberi spasi
+## 5. Konjungsi intrakalimat dan kalimat efektif bersyarat
 
----
+Konjungsi intrakalimat (`serta`, `dan`, `tetapi`, `maka`, `sehingga`) tidak boleh diletakkan di awal kalimat.
 
-**Kata yang tidak boleh diletakkan di awal kalimat**
+### Pola di tengah kalimat
 
-**serta, dan, tetapi, maka, sehingga**: tidak digunakan di awal kalimat
+- `... sehingga ...` (tanpa koma di depan `sehingga`)
+- `..., sedangkan ...`
+- `..., tetapi ...`
+- `..., maka ...` (hanya bila klausa sebelum dan sesudahnya tetap membentuk struktur efektif; lihat larangan pola `Jika ..., maka ...` di bawah)
 
-Penggunaan di tengah kalimat:
+### Pola "karena" dan "jika"
 
-- … sehingga … (ini penulisan yang benar)
-- …, sedangkan…
-- …, tetapi …
-- …., maka …
+- Awal kalimat (anak kalimat mendahului induk kalimat): `Karena ..., [inti kalimat].`
+- Tengah kalimat (induk kalimat mendahului anak kalimat): `... karena ...` (tanpa koma)
+- Pola tidak efektif: `Jika ..., maka ...` — kalimat kehilangan inti kalimat; hapus `maka`.
+- Pola efektif: `Jika ..., [inti kalimat].`
+- Contoh tidak efektif untuk dihindari: `Saya lapar, maka saya akan makan.`
 
----
+## 6. Konjungsi antarkalimat di awal kalimat
 
-Karena ….., …inti kalimat
-… karena …. (tdk perlu koma)
+Konjungsi antarkalimat boleh mengawali kalimat dan wajib diikuti tanda koma (`,`).
 
-Jika…, maka… — kalimat tidak efektif, tidak ada inti kalimat
-Jika…, …inti kalimat…
+Contoh:
+- `Oleh karena itu, ...`
+- `Selain itu, ...`
+- `Selanjutnya, ...`
+- `Namun, ...`
+- `Akan tetapi, ...`
+- `Berikutnya, ...`
+- `Padahal, ...`
 
-Saya lapar, maka saya akan makan.
+## 7. Kata depan "di" vs imbuhan "di-"
 
----
+- **Digabung (`di-`)**: jika melekat pada kata kerja atau kata sifat (imbuhan pasif).
+- **Dipisah (`di`)**: jika berfungsi sebagai kata depan yang menunjukkan lokasi, letak, atau posisi.
 
-**Konjungsi** di awal kalimat/konjungsi antarkalimat diikuti koma.
+## 8. Keterangan di awal kalimat
 
-Konjungsi antarkalimat, berada di awal kalimat diikuti koma.
+Keterangan yang diletakkan di awal kalimat wajib diikuti tanda koma (`,`) sebelum inti kalimat.
 
-- Oleh karena itu, …
-- Selain itu, …
-- Selanjutnya, …
-- Namun, …
-- Akan tetapi, …
-- Berikutnya, …
-- Padahal, …
+Pola pembuka umum:
+- `Di dalam ..., ...`
+- `Dengan ..., ...`
+- `Berdasarkan ..., ...`
+- `Seperti yang telah dijelaskan sebelumnya, ...`
+- `Dalam ..., ...`
+- `Bagi ..., ...`
+- `Pada ..., ...`
+- `Selain ..., ...`
+- `Melalui ..., ...`
+- `Ketika ..., ...`
+- `Untuk ..., ...`
+- `Dari ..., ...`
+- `Secara ..., ...`
 
----
+## 9. Tanda pisah untuk rentang ("sampai dengan")
 
-Bedakan penggunaan **di** yang dipisah dan yang digabung.
+Gunakan tanda pisah/strip panjang (`—`) tanpa spasi untuk rentang angka atau halaman yang bermakna `'sampai dengan'` (`s.d.`), bukan tanda hubung pendek (`-`).
 
-Kata kerja/kata sifat digabung.
-**di** menunjukkan lokasi, letak, posisi: penulisannya dipisah.
+- Contoh: `3—4`, `53—55`.
+- Catatan pengetikan di pengolah kata: mengetik `3--4` atau `53--55` lalu menekan spasi biasanya memicu *autoformat* menjadi garis panjang (`—`). Pastikan hasil akhir menggunakan tanda pisah tanpa spasi di kedua sisi.
 
----
+## 10. Kalimat tidak efektif berpola "Berdasarkan ..., maka ..."
 
-Di antaranya tidak perlu diikuti titik dua, biasanya berupa kalimat lanjutan, bukan poin.
-Kalau titik dua tidak perlu "yaitu", tidak perlu "di antaranya".
+- Pola salah: `Berdasarkan ..., maka ...`
+- Penyebab: seluruh bagian kalimat berubah menjadi keterangan sehingga tidak memiliki inti kalimat (`S-P` atau `P-S`).
+- Perbaikan: hapus `maka` sehingga setelah keterangan awal langsung diikuti inti kalimat (`S-P` atau `P-S`).
+  - Contoh perbaikan: `Berdasarkan ... (K), dapat disimpulkan bahwa ...`
+- Periksa dan perbaiki seluruh pola serupa (`Dengan ..., maka ...`, `Menurut ..., maka ...`, dst.) meskipun tidak ditandai secara eksplisit.
 
----
+## 11. Format kutipan
 
-**Keterangan di bagian awal perlu diikuti koma**
+### Kutipan langsung
 
-Di dalam …, …
-Dengan …., …
-Berdasarkan …, …
-Seperti yang telah dijelaskan sebelumnya, …
-Dalam …, …
-Bagi …, …
-Pada …, …
-Selain …, ….
-Melalui…, …
-Ketika …, …
-Untuk …, …
-Dari …, …
-Secara…. , …
+Teks dikutip verbatim tanpa perubahan, diapit tanda petik ganda, dan disertai sumber beserta halaman:
 
----
+```text
+"..." (Abidin, dkk., 2017, hlm. 12), ...
+```
 
-**Gunakan strip panjang untuk s.d.**
+### Kutipan tidak langsung (parafrasa)
 
-3--4
-Lalu beri spasi setelah angka 4 (garis akan memanjang sendiri)
+Gunakan salah satu dari empat bentuk berikut:
 
-Harusnya pakai strip panjang 53--55 (beri spasi setelah angka 55, garis akan panjang sendiri)
-
----
-
-**Kalimat tidak efektif**
-
-Berdasarkan….., maka ….
-
-Hapus kata "maka". Kalimat seperti ini bentuknya keterangan semua, tidak ada S tidak ada P (inti kalimat). Kalau di depan sudah ada keterangan…, (setelahnya) S P/P S (ini inti kalimat).
-
-Perbaikan:
-
-> Berdasarkan …. (K), dapat disimpulkan bahwa …
-
-Perbaiki penulisan serupa meski tidak ditandai (ada banyak kesalahan seperti ini, berhati-hati).
-
----
-
-**Kutipan langsung**: tidak ada perubahan, `"……" (Abidin, dkk., 2017, hlm. 12), ...`
-
-Perbaiki penulisan **KUTIPAN tidak langsung**. Macam bentuk pengutipan:
-
-1. ….inti kalimat yg sudah diparafrasakan …(nama akhir, tahun, hlm. …)./ (nama akhir, tahun: halaman)
-2. **Menurut** Cresswell (tahun, hlm. …), …. (langsung pokok yg dibicarakan)…
-   Kata "Menurut" diikuti koma setelah keterangan tahun dan halaman kutipan.
-3. Cresswell (tahun, hlm. …) **menyatakan** bahwa …
-   Kata "menyatakan" bisa diganti: menyebutkan, menjelaskan, memaparkan, menjelaskan, dll.
-4. Jika menemukan beberapa teori atau beberapa pendapat yang sejalan/sama intinya dari beberapa sumber, penulisan bisa dg mengabstraksi ide-ide itu dalam kalimat parafrasa Anda sendiri dan menggabungkan sumbernya seperti bentuk berikut ini.
-
-   ……kalimat abstraksi dan parafrasa………… (Ayubi, tahun, hlm. …; Beni, tahun; Cici, tahun).
-
-   ………………………………………. (Ayubi, 2022; Beni, 2019; Cici, 2021).
+1. **Sitasi di akhir kalimat parafrasa:**
+   `... inti kalimat yang sudah diparafrasakan ... (Nama Akhir, tahun, hlm. ...).` atau `(Nama Akhir, tahun: halaman).`
+2. **Diawali kata "Menurut":**
+   `Menurut Creswell (tahun, hlm. ...), ... [langsung pokok yang dibicarakan] ...`
+   - Tanda koma diletakkan setelah keterangan tahun dan halaman, bukan setelah nama penulis.
+3. **Nama penulis sebagai subjek kalimat:**
+   `Creswell (tahun, hlm. ...) menyatakan bahwa ...`
+   - Variasikan verba pelapor agar tidak repetitif, misalnya `menyebutkan`, `menjelaskan`, `memaparkan`, `mengungkapkan`, dan sejenisnya.
+4. **Sintesis beberapa sumber yang sejalan:**
+   Abstraksikan beberapa pendapat atau teori yang sejalan menjadi satu kalimat parafrasa, lalu gabungkan seluruh sumber dalam satu kurung dipisahkan tanda titik koma (`;`):
+   - `... kalimat abstraksi dan parafrasa ... (Ayubi, tahun, hlm. ...; Beni, tahun; Cici, tahun).`
+   - `... kalimat abstraksi dan parafrasa ... (Ayubi, 2022; Beni, 2019; Cici, 2021).`

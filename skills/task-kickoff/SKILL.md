@@ -5,30 +5,30 @@ description: Use when the user shares a ClickUp task link or task ID, or asks to
 
 # Task kickoff
 
-Gather full ticket context, cross-check it against the real codebase and API contracts, and resolve every gap with the user before editing any file. Ticket descriptions are frequently stale or incomplete.
+Gather full ticket context, check it against the real codebase and API contracts, and resolve every gap with the user before editing any file. Ticket descriptions are often stale or incomplete.
 
 ## Steps
 
-1. **Pull full ticket truth (`clickup`).**
+1. **Read the full ticket (`clickup`).**
    - Fetch the task and full comment thread with `cup activity <id>` and child items with `cup subtasks <id>`.
-   - List attachments with `cup attachments <id>` and inspect every image in the task description and comments (`cup attach-get <id> --all`). Never skip comment screenshots or mockups.
+   - List attachments with `cup attachments <id>` and inspect every image in the task description and comments with `cup attach-get <id> --all`. Never skip comment screenshots or mockups.
 
 2. **Cross-check against code and docs.**
    - Read repository docs (`docs/`, `AGENTS.md`, `CLAUDE.md`, or equivalent) if present.
    - Check local or sibling API specs and collections (Bruno, OpenAPI, Postman, schema files) for exact permission enums, endpoint paths, and payload shapes.
-   - For any referenced peer commit or PR, read the actual diff (`git show` / `git diff`). Never infer behavior from commit titles alone.
+   - For any referenced peer commit or PR, read the actual diff with `git show` or `git diff`. Never infer behavior from commit titles alone.
    - Inspect the closest existing feature in the repo to match local naming, structure, and conventions.
 
-3. **Report discrepancies.**
+3. **Report mismatches.**
    - List every mismatch between the ticket description, comment thread, screenshots, API docs, and current codebase.
 
 4. **Clarify before coding (`grilling` / `grill-me`).**
-   - Ask concise, concrete questions for every ambiguity, discrepancy, or unconfirmed edge case.
+   - Ask short, concrete questions for every ambiguity, mismatch, or unconfirmed edge case.
    - Stop here until the user confirms scope. Do not edit code or invent fallback behavior during kickoff.
 
 ## Completion criterion
 
-Ticket comments and images are read, repo docs and API contracts are verified, every discrepancy is listed, and all open questions are answered by the user before the first code edit.
+You read all ticket comments and images, checked repo docs and API contracts, listed every mismatch, and got user answers to all open questions before the first code edit.
 
 ## Common mistakes
 
