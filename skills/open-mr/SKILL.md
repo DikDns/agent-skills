@@ -34,12 +34,26 @@ Commit verified work by intent, gather proof via `capture-evidence` for UI, endp
 
    - Write the summary or description in plain English. Keep file paths, function names, code citations, and AI buzzwords out of the summary.
    - Keep evidence concrete. Omit it only if the user explicitly asks for a text-only MR with no evidence.
-   - End every MR/PR body with a centered subtle footer naming the active model (with version) and thinking effort:
+   - End every MR/PR body with the left-aligned SVG signature from `https://agent-signature.vercel.app/api/sig` naming the active model (with version) and thinking effort (URL-encode `model` and `effort`; omit `effort` when not applicable):
+     - **GitHub PRs:**
 
-     ```markdown
-     ---
-     <p align="center"><sub>⟡ ── ✦ shipped by <Model Name & Version> · <thinking effort> ✦ ── ⟡</sub></p>
-     ```
+       ```markdown
+       ---
+       <p align="left">
+         <picture>
+           <source media="(prefers-color-scheme: dark)" srcset="https://agent-signature.vercel.app/api/sig?model=<Model>&effort=<effort>&theme=dark">
+           <source media="(prefers-color-scheme: light)" srcset="https://agent-signature.vercel.app/api/sig?model=<Model>&effort=<effort>&theme=light">
+           <img alt="shipped with <Model Name & Version> · <thinking effort>" src="https://agent-signature.vercel.app/api/sig?model=<Model>&effort=<effort>&theme=auto">
+         </picture>
+       </p>
+       ```
+
+     - **GitLab MRs:**
+
+       ```markdown
+       ---
+       <img alt="shipped with <Model Name & Version> · <thinking effort>" src="https://agent-signature.vercel.app/api/sig?model=<Model>&effort=<effort>&theme=auto">
+       ```
 
 4. **Open the merge request.**
    - Push the branch and create the request using the repo's  CLI:
