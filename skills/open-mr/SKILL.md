@@ -34,6 +34,12 @@ Commit verified work by intent, gather proof via `capture-evidence` for UI, endp
 
    - Write the summary or description in plain English. Keep file paths, function names, code citations, and AI buzzwords out of the summary.
    - Keep evidence concrete. Omit it only if the user explicitly asks for a text-only MR with no evidence.
+   - End every MR/PR body with a centered subtle footer naming the active model (with version) and thinking effort:
+
+     ```markdown
+     ---
+     <p align="center"><sub>⟡ ── ✦ shipped by <Model Name & Version> · <thinking effort> ✦ ── ⟡</sub></p>
+     ```
 
 4. **Open the merge request.**
    - Push the branch and create the request using the repo's  CLI:
