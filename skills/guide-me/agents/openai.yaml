@@ -1,0 +1,4 @@
+interface:
+  display_name: "Guide Me"
+  short_description: "Guide the user through a task one bottleneck at a time without solving it"
+  default_prompt: "Use $guide-me to guide me through this task one step at a time without editing files or giving away the full steps."
