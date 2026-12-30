@@ -9,7 +9,7 @@ description: Use when about to draft a new paragraph or narrative subsection of 
 
 Bangun setiap paragraf akademik formal dari satu ide pokok yang eksplisit, lalu susun sebagai deduktif atau induktif sesuai fungsinya. Rumuskan ide pokok dan pilih jenis paragraf sebelum menulis kalimat penuh. Menulis dulu lalu memikirkan struktur belakangan sering membuat paragraf melebar ke lebih dari satu topik atau mengaburkan kalimat utamanya.
 
-Setelah draf paragraf selesai, jalankan `ta-kaidah-kebahasaan-ilmiah` sebagai pemeriksaan akhir sesudah langkah 4 di bawah.
+Setelah draf paragraf selesai, jalankan `/ta-kaidah-kebahasaan-ilmiah` sebagai pemeriksaan akhir sesudah langkah 4 di bawah.
 
 ## Alur wajib untuk tiap paragraf baru
 
@@ -53,4 +53,4 @@ Berhenti dan rumuskan ulang sebelum lanjut menulis jika menemukan salah satu kon
 
 ## Setelah paragraf ditulis
 
-Jalankan pemeriksaan akhir dengan `ta-kaidah-kebahasaan-ilmiah` untuk kaidah kebahasaan, EYD, dan format kutipan sebelum menganggap paragraf selesai. Jika gaya dan ritme perlu diselaraskan dengan tulisan pengguna sebelumnya, cek juga `ta-gaya-akademik`.
+Jalankan pemeriksaan akhir dengan `/ta-kaidah-kebahasaan-ilmiah` untuk kaidah kebahasaan, EYD, dan format kutipan sebelum menganggap paragraf selesai. Jika gaya dan ritme perlu diselaraskan dengan tulisan pengguna sebelumnya, cek juga `/ta-gaya-akademik`.

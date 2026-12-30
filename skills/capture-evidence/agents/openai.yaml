@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capture Evidence"
+  short_description: "Capture visual proof for UI, endpoint, or behavior changes"
+  default_prompt: "Use $capture-evidence to capture sanitized visual proof for this change."

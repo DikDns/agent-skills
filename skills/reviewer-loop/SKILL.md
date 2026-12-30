@@ -13,9 +13,10 @@ immediately.
 
 ## Reviewer
 
-Use latest Gemini Neon model (via `delegate_task` with `role: "review"` in
-orca, or a native Neon subagent outside orca), unless the user names another
-model. One reviewer at a time; it must not start subagents.
+Use the latest Gemini Neon model (via `delegate_task` with `role: "review"` in
+Orca using `/orca-cli`, falling back to a native Neon subagent outside Orca),
+unless the user names another model. One reviewer at a time; it must not start
+subagents.
 
 ## Budget
 
@@ -73,7 +74,7 @@ from review changes, stop immediately and check with the user before doing more.
 Run another round only if a blocker or `should` is still open, or if behavior
 code changed after the last review.
 
-Send a fresh review task (or follow up the saved subagent) with the original
+Send a fresh review task (or follow up with the saved subagent) with the original
 brief, what you fixed or disputed (with evidence), and the diff since the last
 round. Ask the reviewer to check only open findings and changed code, and mark
 each old ID as `resolved` or `still open: <reason>`.
@@ -87,7 +88,7 @@ each old ID as `resolved` or `still open: <reason>`.
 Do not push during the loop. Push after approval only if asked. When pushing to
 a PR, add above the model blurb:
 
-`Reviewed with reviewer-loop: <N> rounds with <model display name>. Verdict: approved.`
+`Reviewed in <N> rounds with <model display name>. Verdict: approved.`
 
 Summarize: rounds, model used, diff size before/after, what changed, declined
 findings, and whether you pushed.

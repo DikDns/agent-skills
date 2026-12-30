@@ -1,0 +1,4 @@
+interface:
+  display_name: "TA Draft and Verify"
+  short_description: "Draft, verify citations, and check formal Indonesian TA prose"
+  default_prompt: "Use $ta-draft-verify to draft and verify this formal Indonesian academic section."

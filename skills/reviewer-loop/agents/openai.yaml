@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reviewer Loop"
+  short_description: "Run a second-model code review loop before or after a PR"
+  default_prompt: "Use $reviewer-loop to run a second-model review loop on the current diff."

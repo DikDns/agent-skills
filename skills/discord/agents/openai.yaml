@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discord REST API"
+  short_description: "Read, send, reply, and manage Discord channels via REST API"
+  default_prompt: "Use $discord to read or post the requested Discord message or thread."

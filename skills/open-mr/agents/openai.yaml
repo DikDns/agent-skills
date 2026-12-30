@@ -1,0 +1,4 @@
+interface:
+  display_name: "Open MR"
+  short_description: "Commit verified work, gather proof, and open an MR or PR"
+  default_prompt: "Use $open-mr to commit verified changes and open the merge or pull request."

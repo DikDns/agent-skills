@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kickoff Task"
+  short_description: "Audit a ClickUp ticket against code and specs before editing"
+  default_prompt: "Use $kickoff-task to inspect this ticket against the codebase and clarify gaps."

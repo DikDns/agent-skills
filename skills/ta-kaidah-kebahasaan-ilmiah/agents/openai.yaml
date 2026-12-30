@@ -1,0 +1,4 @@
+interface:
+  display_name: "TA Kaidah Kebahasaan"
+  short_description: "Check formal Indonesian academic grammar, EYD V, and citations"
+  default_prompt: "Use $ta-kaidah-kebahasaan-ilmiah to audit this academic draft against EYD V rules."

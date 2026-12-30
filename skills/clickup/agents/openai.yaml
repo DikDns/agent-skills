@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClickUp CLI"
+  short_description: "Read and manage ClickUp tasks, docs, chat, and sprints via cup"
+  default_prompt: "Use $clickup to inspect or update the requested ClickUp item via cup."

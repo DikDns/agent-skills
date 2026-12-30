@@ -1,0 +1,4 @@
+interface:
+  display_name: "TA Gaya Akademik"
+  short_description: "Match Indonesian thesis voice, rhythm, and citation phrasing"
+  default_prompt: "Use $ta-gaya-akademik to calibrate this draft to the established thesis voice."

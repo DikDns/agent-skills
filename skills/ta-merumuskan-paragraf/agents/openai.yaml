@@ -1,0 +1,4 @@
+interface:
+  display_name: "TA Merumuskan Paragraf"
+  short_description: "Plan ide pokok and paragraph structure before drafting prose"
+  default_prompt: "Use $ta-merumuskan-paragraf to plan the ide pokok and structure before writing."

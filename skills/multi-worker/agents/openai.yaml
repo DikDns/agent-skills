@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multi Worker"
+  short_description: "Run parallel agents across Orca worktrees and align findings"
+  default_prompt: "Use $multi-worker to run parallel providers on this task in separate Orca worktrees."

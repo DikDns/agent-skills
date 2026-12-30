@@ -1,0 +1,4 @@
+interface:
+  display_name: "Unslop"
+  short_description: "Cut AI writing tells and tighten prose into plain human voice"
+  default_prompt: "Use $unslop to strip AI tells and tighten this draft into plain English."

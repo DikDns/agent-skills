@@ -1,15 +1,15 @@
 ---
-name: task-kickoff
+name: kickoff-task
 description: Use when the user shares a ClickUp task link or task ID, or asks to start a new ticket before editing code.
 ---
 
-# Task kickoff
+# kickoff-task
 
-Gather full ticket context, check it against the real codebase and API contracts, and resolve every gap with the user before editing any file. Ticket descriptions are often stale or incomplete.
+Gather full ticket context, check it against the real codebase and API contracts, and resolve every gap with the user using `/grill-me` (or `/grill-with-docs` if the task is heavy) before editing any file. Ticket descriptions are often stale or incomplete.
 
 ## Steps
 
-1. **Read the full ticket (`clickup`).**
+1. **Read the full ticket (`/clickup`).**
    - Fetch the task and full comment thread with `cup activity <id>` and child items with `cup subtasks <id>`.
    - List attachments with `cup attachments <id>` and inspect every image in the task description and comments with `cup attach-get <id> --all`. Never skip comment screenshots or mockups.
 
@@ -22,7 +22,7 @@ Gather full ticket context, check it against the real codebase and API contracts
 3. **Report mismatches.**
    - List every mismatch between the ticket description, comment thread, screenshots, API docs, and current codebase.
 
-4. **Clarify before coding (`grilling` / `grill-me`).**
+4. **Clarify before coding (`/grilling` / `/grill-me`).**
    - Ask short, concrete questions for every ambiguity, mismatch, or unconfirmed edge case.
    - Stop here until the user confirms scope. Do not edit code or invent fallback behavior during kickoff.
 

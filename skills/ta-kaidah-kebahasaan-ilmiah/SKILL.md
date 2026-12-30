@@ -16,7 +16,7 @@ Rujukan lengkap (buka file sesuai topik saat ragu, jangan hanya mengandalkan rin
 - `references/eyd-v-tanda-baca.md`: EYD V Bab III (Penggunaan Tanda Baca) tentang titik, koma, titik koma, titik dua, tanda hubung, tanda pisah, tanda tanya, tanda seru, elipsis, petik ganda/tunggal, kurung, kurung siku, garis miring, dan apostrof.
 - `references/eyd-v-unsur-serapan.md`: EYD V Bab IV (Penulisan Unsur Serapan) berisi 95 kaidah serapan umum dan 4 kaidah serapan khusus dari bahasa asing dan daerah.
 
-Saat akan mulai menulis paragraf baru (bukan sekadar menyunting kalimat), gunakan `ta-merumuskan-paragraf` lebih dahulu. Skill ini dijalankan setelah draf tersedia.
+Saat akan mulai menulis paragraf baru (bukan sekadar menyunting kalimat), gunakan `/ta-merumuskan-paragraf` lebih dahulu. Skill ini dijalankan setelah draf tersedia.
 
 ## 1. Objektivitas
 

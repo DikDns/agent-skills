@@ -9,23 +9,23 @@ Run these four steps in order so paragraph structure, citations, thesis voice, a
 
 ## Pipeline
 
-1. **Plan each paragraph (`ta-merumuskan-paragraf`).**
+1. **Plan each paragraph (`/ta-merumuskan-paragraf`).**
    - Lock one explicit `ide pokok`, pick paragraph type (`deduktif` or `induktif`), and outline 2 to 4 supporting points before writing full sentences.
    - Tag any factual claim or figure that lacks a verified source with `[perlu sumber]`. Never invent data or citations.
 
 2. **Verify every reference before citing.**
-   - Confirm author names, publication year, title, and DOI against CrossRef or Zotero (`zotero-skills`) before inserting a citation.
+   - Confirm author names, publication year, title, and DOI against CrossRef or Zotero (`/zotero-skills`) before inserting a citation.
    - Check that the cited paper actually supports the claim being paraphrased.
 
-3. **Draft and calibrate voice (`ta-gaya-akademik`).**
+3. **Draft and calibrate voice (`/ta-gaya-akademik`).**
    - Match the user's established thesis rhythm and transitions.
    - Keep each paragraph to 3 or 4 sentences, with 5 as a hard cap. Move overflow detail to another paragraph or section.
    - Explain every technical term, method name, or statistical metric in plain Indonesian on first mention, or cut the term.
 
-4. **Run final lint and unslop (`ta-kaidah-kebahasaan-ilmiah` + `unslop`).**
+4. **Run final lint and unslop (`/ta-kaidah-kebahasaan-ilmiah` + `/unslop`).**
    - Run the complete formal Indonesian self-check: objective tone with no first-person pronouns, zero `di mana` or `yang mana` calques, proper `di-` vs `di` and `pun`, valid `dkk.` for 3 or more authors only, accurate citation punctuation, and consistent italics for foreign terms.
    - Cut jargon, buzzwords, filler, and stiff AI phrasing.
-   - If a habit in `ta-gaya-akademik` conflicts with `ta-kaidah-kebahasaan-ilmiah`, `ta-kaidah-kebahasaan-ilmiah` wins.
+   - If a habit in `/ta-gaya-akademik` conflicts with `/ta-kaidah-kebahasaan-ilmiah`, `/ta-kaidah-kebahasaan-ilmiah` wins.
 
 ## Completion criterion
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Delegate Task"
+  short_description: "Hand off the current thread with shared memory and a tight brief"
+  default_prompt: "Use $delegate-task to save a handoff and pass a brief to another thread."
